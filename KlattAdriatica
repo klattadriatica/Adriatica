@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Adriatica — Maler og håndverkstjenester i Bergen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --accent:#1f6feb;
+      --bg:#f7f8fb;
+      --card:#ffffff;
+      --muted:#6b7280;
+      --radius:14px;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:#0f1724;line-height:1.5}
+    .container{max-width:1100px;margin:0 auto;padding:28px}
+
+    /* Header */
+    header{background:linear-gradient(180deg, rgba(31,111,235,0.06), transparent);backdrop-filter:saturate(120%);}
+    .top{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .logo{display:flex;gap:14px;align-items:center}
+    .logo .mark{width:52px;height:52px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#0ea5a0);display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    nav{display:flex;gap:18px;align-items:center}
+    nav a{color:#0f1724;text-decoration:none;font-weight:600}
+    .cta{background:var(--accent);color:white;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:28px;align-items:center;padding:28px 0}
+    .hero h1{font-size:34px;margin:0 0 8px}
+    .hero p{color:var(--muted);margin:0 0 18px}
+    .buttons{display:flex;gap:12px}
+    .button-outline{border:2px solid var(--accent);padding:10px 14px;border-radius:10px;text-decoration:none;color:var(--accent);font-weight:600}
+
+    .card{background:var(--card);border-radius:var(--radius);padding:18px;box-shadow:0 6px 18px rgba(12,16,24,0.06)}
+    .service-list{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    .service{padding:12px;border-radius:10px;background:linear-gradient(180deg,#ffffff, #fbfdff);border:1px solid #eef2ff}
+    .service h4{margin:0 0 6px}
+    .muted{color:var(--muted)}
+
+    /* Sections */
+    section{padding:28px 0;border-bottom:1px solid #eef2ff}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+
+    /* Contact */
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .contact-item{display:flex;gap:10px;align-items:flex-start}
+    .contact-item strong{display:block}
+
+    footer{padding:22px 0;text-align:center;color:var(--muted)}
+
+    /* Responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr;}
+      .service-list{grid-template-columns:1fr}
+      .grid{grid-template-columns:1fr}
+      .contact-grid{grid-template-columns:1fr}
+      nav{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container top">
+      <div class="logo">
+        <div class="mark">A</div>
+        <div>
+          <div style="font-weight:700">Adriatica</div>
+          <div style="font-size:12px;color:var(--muted)">Maler | Oppussing | Entreprenørtjenester — Bergen</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#tjenester">Tjenester</a>
+        <a href="#om">Om oss</a>
+        <a href="#referanser">Referanser</a>
+        <a href="#kontakt" class="cta">Kontakt oss</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <h1>Profesjonell maler og håndverker i Bergen</h1>
+        <p>Adriatica tilbyr malertjenester, oppsetting av gipsvegger og -tak, samt utskifting av dører og gulv. Vi jobber lokalt i Bergen med fokus på kvalitet, punktlighet og god kommunikasjon.</p>
+        <div class="buttons">
+          <a class="cta" href="#kontakt">Be om tilbud</a>
+          <a class="button-outline" href="#tjenester">Se tjenester</a>
+        </div>
+
+        <div style="margin-top:20px;display:flex;gap:12px">
+          <div class="card" style="padding:12px;display:flex;flex-direction:column;gap:8px">
+            <div style="font-weight:700">Rask befaring</div>
+            <div class="muted">Vi gir prisoverslag og faglig råd — direkte i Bergen.</div>
+          </div>
+          <div class="card" style="padding:12px;display:flex;flex-direction:column;gap:8px">
+            <div style="font-weight:700">Garanti på arbeid</div>
+            <div class="muted">Vi bruker materialer av høy kvalitet og gir garanti på utført arbeid.</div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="card">
+        <h3 style="margin-top:0">Våre topp-tjenester</h3>
+        <div class="service-list">
+          <div class="service"><h4>Maling (innendørs)</h4><div class="muted">Sparkling, grunning og sluttstrøk — vegger og tak.</div></div>
+          <div class="service"><h4>Oppsetting av gips (GK)</h4><div class="muted">Vegger, dekker og nedforede himlinger — profesjonell montasje.</div></div>
+          <div class="service"><h4>Utskifting av dører</h4><div class="muted">Montering av nye inner- eller ytterdører, justering og listverk.</div></div>
+          <div class="service"><h4>Legging av gulv</h4><div class="muted">Parkett, laminat og gulvlegging med ferdig resultat.</div></div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="tjenester">
+      <h2>Tjenester</h2>
+      <div class="grid">
+        <div>
+          <p class="muted">Vi dekker alle fasetter av oppussing for private og bedrifter i Bergen. Nedenfor finner du noen av hovedtjenestene vi tilbyr.</p>
+          <ul>
+            <li><strong>Maling & Sparkling:</strong> Forarbeid, sparkling, grunning og to sluttstrøk. Flatebeskyttelse og ryddig arbeidsplass.</li>
+            <li><strong>Oppsetting av gipsvegger og -himlinger:</strong> Rask og stabil konstruksjon, lyd- og brannkrav kan ivaretas ved behov.</li>
+            <li><strong>Utskifting av dører:</strong> Demontering, tilpassing, montering og etterarbeid av dør og karm.</li>
+            <li><strong>Gulvlegging:</strong> Avretting, underlag, og legging av parkett eller laminat.</li>
+            <li><strong>Småentrepriser:</strong> Mindre kjøkkenoppdrag, listverk, og tilpasninger kronet med finish.</li>
+          </ul>
+        </div>
+        <div>
+          <div class="card">
+            <h3>Hvordan vi jobber</h3>
+            <ol style="margin:0 0 0 18px">
+              <li>Gratis befaring og prisoverslag (ikke-bindende).</li>
+              <li>Fleksibel planlegging etter ditt behov.</li>
+              <li>Profesjonell utførelse med ryddig arbeidsplass.</li>
+              <li>Sluttkontroll og kunden godkjenner resultatet.</li>
+            </ol>
+            <p class="muted" style="margin-top:10px">Vi er forsikret og følger norske regler og standarder ved arbeid i private hjem og offentlige bygg.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="referanser">
+      <h2>Referanser</h2>
+      <div class="grid">
+        <div class="card">
+          <p style="margin:0 0 8px">"Rask, effektiv og veldig nøye jobb — anbefales!"</p>
+          <div class="muted">— Kunde i Bergen</div>
+        </div>
+        <div class="card">
+          <p style="margin:0 0 8px">"God kommunikasjon og sluttresultatet over forventning."</p>
+          <div class="muted">— Huseier, Åsane</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontakt">
+      <h2>Kontakt oss</h2>
+      <div class="contact-grid">
+        <div class="card">
+          <h3>Be om gratis befaring</h3>
+          <p class="muted">Fyll inn kontaktinformasjon så tar vi kontakt for befaring og prisoverslag.</p>
+          <form onsubmit="event.preventDefault(); alert('Takk — vi tar kontakt! (Dette er et eksempel — bytt ut med ekte backend)');" style="display:grid;gap:10px">
+            <input type="text" placeholder="Navn" required style="padding:10px;border-radius:8px;border:1px solid #e6eefc">
+            <input type="tel" placeholder="Telefon (f.eks. +47 123 45 678)" required style="padding:10px;border-radius:8px;border:1px solid #e6eefc">
+            <input type="email" placeholder="E-post" required style="padding:10px;border-radius:8px;border:1px solid #e6eefc">
+            <textarea placeholder="Kort beskrivelse av prosjektet" rows="4" style="padding:10px;border-radius:8px;border:1px solid #e6eefc"></textarea>
+            <div style="display:flex;gap:8px">
+              <button class="cta" type="submit">Send forespørsel</button>
+              <a class="button-outline" href="mailto:kontakt@adriatica.no">Send e-post</a>
+            </div>
+          </form>
+        </div>
+
+        <div class="card">
+          <h3>Direkte kontakt</h3>
+          <div class="contact-item"><div style="font-weight:700">Telefon</div><div class="muted">+47 486 16 267 (legg inn ditt nummer)</div></div>
+          <div class="contact-item"><div style="font-weight:700">E-post</div><div class="muted">adrianklatt@wp.pl(legg inn din e-post)</div></div>
+          <div class="contact-item"><div style="font-weight:700">Område</div><div class="muted">Bergen og omegn</div></div>
+
+          <div style="margin-top:12px">
+            <h4>Åpningstider</h4>
+            <div class="muted">Man–Fre: 08:00–17:00</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div style="text-align:left">
+          <strong>Adriatica</strong><div class="muted">Maler | Oppussing — Bergen</div>
+        </div>
+        <div class="muted">© <span id="year"></span> Adriatica — Alle rettigheter reservert.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
